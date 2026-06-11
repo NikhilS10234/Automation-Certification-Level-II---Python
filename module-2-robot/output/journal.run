@@ -1,0 +1,416 @@
+{"when":1781184681,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781184681,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.411s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781184681,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.028s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 4408/22212)"}
+{"when":1781184841,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781184841,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.413s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781184841,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.020s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 27312/18852)"}
+{"when":1781184891,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 50.467s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781184891,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.199s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781184892,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.694s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781184892,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781184892,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781184893,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[6220:python.exe]"}
+{"when":1781184893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 211.903s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781184893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.216s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781184894,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.676s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781184894,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781184894,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781184894,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[28764:python.exe]"}
+{"when":1781184896,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}{"when":1781184896,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+
+{"when":1781184896,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781184896,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781184898,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781184898,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.247s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.008s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 13560/22032)"}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.279s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.439s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781185649,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781185650,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[10440:python.exe]"}
+{"when":1781185668,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[9784:node.exe 10440:python.exe]"}
+{"when":1781185670,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 5 ... map[9784:node.exe 10440:python.exe 20728:chrome.exe 27792:chrome.exe 29112:chrome.exe]"}
+{"when":1781185670,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 5 to 8 ... map[160:chrome.exe 9784:node.exe 10440:python.exe 20728:chrome.exe 23816:chrome.exe 26736:chrome.exe 27792:chrome.exe 29112:chrome.exe]"}
+{"when":1781185671,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 8 to 10 ... map[160:chrome.exe 9784:node.exe 10440:python.exe 20728:chrome.exe 20836:chrome.exe 23816:chrome.exe 26736:chrome.exe 27792:chrome.exe 27812:chrome.exe 29112:chrome.exe]"}
+{"when":1781185671,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 9 ... map[160:chrome.exe 9784:node.exe 10440:python.exe 20728:chrome.exe 20836:chrome.exe 23816:chrome.exe 26736:chrome.exe 27792:chrome.exe 29112:chrome.exe]"}
+{"when":1781185672,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[10440:python.exe]"}
+{"when":1781185672,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781185672,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781185673,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781185964,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781185964,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.238s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781185964,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 18656/27628)"}
+{"when":1781185964,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.012s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781185965,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.175s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781185965,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.383s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781185965,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781185965,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781185965,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[11076:python.exe]"}
+{"when":1781185975,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[9528:node.exe 11076:python.exe]"}
+{"when":1781185976,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 10 ... map[9268:chrome.exe 9528:node.exe 11076:python.exe 12820:chrome.exe 23056:chrome.exe 24996:chrome.exe 25016:chrome.exe 25116:chrome.exe 25188:chrome.exe 26232:chrome.exe]"}
+{"when":1781185978,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 1 ... map[11076:python.exe]"}
+{"when":1781185978,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781185978,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781185979,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781186000,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781186000,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.252s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781186000,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 27900/14296)"}
+{"when":1781186000,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781186000,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.148s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781186001,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.374s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781186001,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781186001,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781186001,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[26968:python.exe]"}
+{"when":1781186012,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 5 ... map[14904:chrome.exe 26540:chrome.exe 26968:python.exe 28252:chrome.exe 28676:node.exe]"}
+{"when":1781186013,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 5 to 10 ... map[5988:chrome.exe 14904:chrome.exe 18840:chrome.exe 19548:chrome.exe 24408:chrome.exe 26540:chrome.exe 26968:python.exe 28252:chrome.exe 28676:node.exe 28680:chrome.exe]"}
+{"when":1781186014,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 8 ... map[5988:chrome.exe 14904:chrome.exe 18840:chrome.exe 26540:chrome.exe 26968:python.exe 28252:chrome.exe 28676:node.exe 28680:chrome.exe]"}
+{"when":1781186015,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 8 to 1 ... map[26968:python.exe]"}
+{"when":1781186015,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781186015,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781186016,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781186041,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781186041,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.242s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781186041,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 25932/24128)"}
+{"when":1781186041,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781186042,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.156s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781186042,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.398s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781186042,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781186042,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781186042,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[24416:python.exe]"}
+{"when":1781186052,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[12964:node.exe 24416:python.exe]"}
+{"when":1781186053,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 9 ... map[10988:chrome.exe 12964:node.exe 15192:chrome.exe 21192:chrome.exe 22088:chrome.exe 24396:chrome.exe 24416:python.exe 25712:chrome.exe 27408:chrome.exe]"}
+{"when":1781186054,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 7 ... map[10988:chrome.exe 12964:node.exe 15192:chrome.exe 21192:chrome.exe 24396:chrome.exe 24416:python.exe 25712:chrome.exe]"}
+{"when":1781186055,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 7 to 1 ... map[24416:python.exe]"}
+{"when":1781186055,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781186055,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781186056,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781186828,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781186828,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.281s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781186828,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 18472/19872)"}
+{"when":1781186828,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.012s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781186828,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.165s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781186829,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.406s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781186829,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781186829,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781186829,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[17204:python.exe]"}
+{"when":1781186839,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 5 ... map[9468:chrome.exe 9528:chrome.exe 17204:python.exe 26592:chrome.exe 29348:node.exe]"}
+{"when":1781186840,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 5 to 10 ... map[9468:chrome.exe 9528:chrome.exe 14416:chrome.exe 17204:python.exe 19556:chrome.exe 25984:chrome.exe 26592:chrome.exe 27808:chrome.exe 29168:chrome.exe 29348:node.exe]"}
+{"when":1781186841,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 8 ... map[9468:chrome.exe 9528:chrome.exe 14416:chrome.exe 17204:python.exe 19556:chrome.exe 26592:chrome.exe 29168:chrome.exe 29348:node.exe]"}
+{"when":1781186842,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 8 to 1 ... map[17204:python.exe]"}
+{"when":1781186842,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781186842,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781186843,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187028,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187028,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.387s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187028,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.011s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 10756/13452)"}
+{"when":1781187028,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187028,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.182s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187029,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.653s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187029,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187029,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187029,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[21716:python.exe]"}
+{"when":1781187043,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[21716:python.exe 29264:node.exe]"}
+{"when":1781187043,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 8 ... map[11856:chrome.exe 17120:chrome.exe 21716:python.exe 22196:chrome.exe 24544:chrome.exe 25256:chrome.exe 26496:chrome.exe 29264:node.exe]"}
+{"when":1781187044,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 8 to 10 ... map[2700:chrome.exe 11856:chrome.exe 17120:chrome.exe 21716:python.exe 22196:chrome.exe 23784:chrome.exe 24544:chrome.exe 25256:chrome.exe 26496:chrome.exe 29264:node.exe]"}
+{"when":1781187046,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 7 ... map[11856:chrome.exe 21716:python.exe 22196:chrome.exe 24544:chrome.exe 25256:chrome.exe 26496:chrome.exe 29264:node.exe]"}
+{"when":1781187046,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 7 to 1 ... map[21716:python.exe]"}
+{"when":1781187047,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187047,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187048,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187088,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187088,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.307s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187088,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 17872/17144)"}
+{"when":1781187088,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.013s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187088,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.160s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187089,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.539s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187089,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187089,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187089,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[25508:python.exe]"}
+{"when":1781187103,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[25508:python.exe 28316:node.exe]"}
+{"when":1781187103,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 6 ... map[3364:chrome.exe 19104:chrome.exe 19200:chrome.exe 25508:python.exe 27812:chrome.exe 28316:node.exe]"}
+{"when":1781187104,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 6 to 9 ... map[3364:chrome.exe 11452:chrome.exe 19104:chrome.exe 19200:chrome.exe 25508:python.exe 27276:chrome.exe 27812:chrome.exe 28316:node.exe 28452:chrome.exe]"}
+{"when":1781187105,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 3 ... map[3364:chrome.exe 25508:python.exe 28316:node.exe]"}
+{"when":1781187106,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 3 to 1 ... map[25508:python.exe]"}
+{"when":1781187106,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187106,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187107,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187147,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187147,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.332s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187147,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 28040/1540)"}
+{"when":1781187147,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.006s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187147,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.140s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187148,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.656s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187148,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187148,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187148,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[19492:python.exe]"}
+{"when":1781187158,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[19252:node.exe 19492:python.exe]"}
+{"when":1781187159,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 9 ... map[3820:chrome.exe 4524:chrome.exe 7460:chrome.exe 19252:node.exe 19492:python.exe 20576:chrome.exe 24872:chrome.exe 27432:chrome.exe 27472:chrome.exe]"}
+{"when":1781187162,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 7 ... map[3820:chrome.exe 4524:chrome.exe 7460:chrome.exe 19252:node.exe 19492:python.exe 27432:chrome.exe 27472:chrome.exe]"}
+{"when":1781187162,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187162,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187163,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187260,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187260,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.245s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187260,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 7492/26812)"}
+{"when":1781187260,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187260,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.131s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187261,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.376s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187261,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187261,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187261,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[14096:python.exe]"}
+{"when":1781187270,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[14096:python.exe 23660:node.exe]"}
+{"when":1781187271,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 9 ... map[8796:chrome.exe 14096:python.exe 14788:chrome.exe 19032:chrome.exe 20196:chrome.exe 21160:chrome.exe 23376:chrome.exe 23660:node.exe 28432:chrome.exe]"}
+{"when":1781187273,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[14096:python.exe]"}
+{"when":1781187274,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187274,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187275,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187382,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187382,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.284s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187382,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 19580/8448)"}
+{"when":1781187382,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.012s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187382,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.210s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187383,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.582s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187383,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187383,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187383,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[26340:python.exe]"}
+{"when":1781187393,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[26340:python.exe 28848:node.exe]"}
+{"when":1781187393,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 8 ... map[1048:chrome.exe 1788:chrome.exe 5128:chrome.exe 10828:chrome.exe 24452:chrome.exe 25828:chrome.exe 26340:python.exe 28848:node.exe]"}
+{"when":1781187394,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 8 to 10 ... map[1048:chrome.exe 1788:chrome.exe 5128:chrome.exe 10828:chrome.exe 17352:chrome.exe 22188:chrome.exe 24452:chrome.exe 25828:chrome.exe 26340:python.exe 28848:node.exe]"}
+{"when":1781187397,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 2 ... map[26340:python.exe 28848:node.exe]"}
+{"when":1781187398,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187398,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187399,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187692,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187692,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.248s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187692,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.012s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 14584/13712)"}
+{"when":1781187692,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187692,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.139s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187693,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.385s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187693,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187693,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187693,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[28308:python.exe]"}
+{"when":1781187702,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[8428:node.exe 28308:python.exe]"}
+{"when":1781187702,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 10 ... map[2444:chrome.exe 7028:chrome.exe 8428:node.exe 16100:chrome.exe 16324:chrome.exe 16696:chrome.exe 22156:chrome.exe 24032:chrome.exe 28308:python.exe 28924:chrome.exe]"}
+{"when":1781187704,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 8 ... map[2444:chrome.exe 7028:chrome.exe 8428:node.exe 16100:chrome.exe 22156:chrome.exe 24032:chrome.exe 28308:python.exe 28924:chrome.exe]"}
+{"when":1781187704,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187704,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187705,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781187766,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781187766,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.227s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781187766,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 26700/8632)"}
+{"when":1781187766,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781187766,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.150s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781187767,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.379s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781187767,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781187767,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781187767,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[1236:python.exe]"}
+{"when":1781187776,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 5 ... map[1236:python.exe 13808:chrome.exe 19372:chrome.exe 19412:chrome.exe 28744:node.exe]"}
+{"when":1781187777,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 5 to 10 ... map[1236:python.exe 4568:chrome.exe 7336:chrome.exe 13808:chrome.exe 15196:chrome.exe 19372:chrome.exe 19412:chrome.exe 19540:chrome.exe 28744:node.exe 28812:chrome.exe]"}
+{"when":1781187809,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 1 ... map[1236:python.exe]"}
+{"when":1781187810,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781187810,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781187811,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781188500,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781188500,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.251s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781188500,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 29576/24720)"}
+{"when":1781188500,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781188501,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.143s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781188501,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.394s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781188501,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781188501,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781188501,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[10348:python.exe]"}
+{"when":1781188510,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 5 ... map[10348:python.exe 17184:chrome.exe 24640:chrome.exe 28188:chrome.exe 29548:node.exe]"}
+{"when":1781188511,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 5 to 10 ... map[4680:chrome.exe 10348:python.exe 11448:chrome.exe 12112:chrome.exe 17184:chrome.exe 18796:chrome.exe 24640:chrome.exe 27864:chrome.exe 28188:chrome.exe 29548:node.exe]"}
+{"when":1781188513,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 11 ... map[4680:chrome.exe 10348:python.exe 11448:chrome.exe 12112:chrome.exe 17184:chrome.exe 18796:chrome.exe 24408:chrome.exe 24640:chrome.exe 27864:chrome.exe 28188:chrome.exe 29548:node.exe]"}
+{"when":1781188514,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 11 to 10 ... map[4680:chrome.exe 10348:python.exe 11448:chrome.exe 12112:chrome.exe 17184:chrome.exe 18796:chrome.exe 24640:chrome.exe 27864:chrome.exe 28188:chrome.exe 29548:node.exe]"}
+{"when":1781188561,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 6 ... map[10348:python.exe 12112:chrome.exe 17184:chrome.exe 24640:chrome.exe 28188:chrome.exe 29548:node.exe]"}
+{"when":1781188562,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781188562,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 6 to 0 ... map[]"}
+{"when":1781188562,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781188562,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781188709,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781188709,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.255s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781188709,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.011s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 12228/15276)"}
+{"when":1781188709,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781188709,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.159s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781188710,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.389s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781188710,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781188710,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781188710,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[28940:python.exe]"}
+{"when":1781188719,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 3 ... map[23308:node.exe 24772:chrome.exe 28940:python.exe]"}
+{"when":1781188720,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 3 to 10 ... map[2624:chrome.exe 19068:chrome.exe 20252:chrome.exe 21248:chrome.exe 23308:node.exe 23844:chrome.exe 24772:chrome.exe 28188:chrome.exe 28428:chrome.exe 28940:python.exe]"}
+{"when":1781188759,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 1 ... map[28940:python.exe]"}
+{"when":1781188759,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781188759,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781188761,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781188894,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781188894,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.275s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781188894,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 29608/9268)"}
+{"when":1781188894,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781188894,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.155s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781188894,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.389s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781188895,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781188895,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781188895,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[29404:python.exe]"}
+{"when":1781188912,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[20436:node.exe 29404:python.exe]"}
+{"when":1781188913,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 7 ... map[6236:chrome.exe 12996:chrome.exe 20436:node.exe 21528:chrome.exe 24664:chrome.exe 27224:chrome.exe 29404:python.exe]"}
+{"when":1781188914,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 7 to 9 ... map[6236:chrome.exe 12996:chrome.exe 17184:chrome.exe 20436:node.exe 21528:chrome.exe 24664:chrome.exe 27224:chrome.exe 29072:chrome.exe 29404:python.exe]"}
+{"when":1781188930,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[29404:python.exe]"}
+{"when":1781188931,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781188931,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781188932,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.249s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 22860/11076)"}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.184s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.396s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781189404,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781189405,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[18328:python.exe]"}
+{"when":1781189414,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[18328:python.exe 26188:node.exe]"}
+{"when":1781189414,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 7 ... map[12384:chrome.exe 12696:chrome.exe 18328:python.exe 26188:node.exe 27132:chrome.exe 27844:chrome.exe 28068:chrome.exe]"}
+{"when":1781189415,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 7 to 9 ... map[12384:chrome.exe 12696:chrome.exe 18328:python.exe 19016:chrome.exe 25628:chrome.exe 26188:node.exe 27132:chrome.exe 27844:chrome.exe 28068:chrome.exe]"}
+{"when":1781189431,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[18328:python.exe]"}
+{"when":1781189432,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781189432,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781189433,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.241s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.003s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 1864/1728)"}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.018s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.170s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.384s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781189472,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781189473,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[14112:python.exe]"}
+{"when":1781189482,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 7 ... map[8428:chrome.exe 14112:python.exe 19084:chrome.exe 20584:chrome.exe 23972:chrome.exe 28680:node.exe 28956:chrome.exe]"}
+{"when":1781189482,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 7 to 9 ... map[8428:chrome.exe 14112:python.exe 19084:chrome.exe 20584:chrome.exe 23972:chrome.exe 25812:chrome.exe 26868:chrome.exe 28680:node.exe 28956:chrome.exe]"}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.355s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 28972/25596)"}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.133s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.371s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781189516,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[28804:python.exe]"}
+{"when":1781189526,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[2376:node.exe 28804:python.exe]"}
+{"when":1781189527,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 9 ... map[2376:node.exe 9500:chrome.exe 17164:chrome.exe 22580:chrome.exe 23208:chrome.exe 26652:chrome.exe 28224:chrome.exe 28644:chrome.exe 28804:python.exe]"}
+{"when":1781189529,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[28804:python.exe]"}
+{"when":1781189529,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781189529,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781189531,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781189568,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781189568,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.243s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781189568,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 1608/16168)"}
+{"when":1781189568,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781189568,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.143s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781189569,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.380s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781189569,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781189569,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781189569,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[19292:python.exe]"}
+{"when":1781189578,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[12104:node.exe 19292:python.exe]"}
+{"when":1781189579,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 10 ... map[5260:chrome.exe 6160:chrome.exe 6236:chrome.exe 11624:chrome.exe 12104:node.exe 12732:chrome.exe 19292:python.exe 21680:chrome.exe 24608:chrome.exe 25468:chrome.exe]"}
+{"when":1781189601,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 1 ... map[19292:python.exe]"}
+{"when":1781189602,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781189602,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781189603,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.242s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 25044/7492)"}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.144s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.381s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781189782,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781189783,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[15192:python.exe]"}
+{"when":1781189792,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[15192:python.exe 26696:node.exe]"}
+{"when":1781189792,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 9 ... map[2664:chrome.exe 5604:chrome.exe 10828:chrome.exe 12112:chrome.exe 15192:python.exe 18216:chrome.exe 20528:chrome.exe 25468:chrome.exe 26696:node.exe]"}
+{"when":1781189795,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 5 ... map[2664:chrome.exe 5604:chrome.exe 12112:chrome.exe 15192:python.exe 26696:node.exe]"}
+{"when":1781189795,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781189795,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781189796,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781189850,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781189850,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.228s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 26572/28536)"}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.142s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.372s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781189851,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[26836:python.exe]"}
+{"when":1781189860,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 4 ... map[17872:node.exe 19836:chrome.exe 26072:chrome.exe 26836:python.exe]"}
+{"when":1781189861,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 4 to 9 ... map[4900:chrome.exe 17340:chrome.exe 17872:node.exe 19836:chrome.exe 22048:chrome.exe 26072:chrome.exe 26748:chrome.exe 26836:python.exe 29660:chrome.exe]"}
+{"when":1781189885,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[26836:python.exe]"}
+{"when":1781189885,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781189885,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781189886,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781190871,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.257s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.011s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 16288/6320)"}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.288s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.445s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781190872,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781190873,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[11400:python.exe]"}
+{"when":1781190891,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[11400:python.exe 18248:cmd.exe]"}
+{"when":1781190891,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 1 ... map[11400:python.exe]"}
+{"when":1781190892,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[11400:python.exe 28808:node.exe]"}
+{"when":1781190892,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 3 ... map[11400:python.exe 15336:chrome.exe 28808:node.exe]"}
+{"when":1781190893,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 3 to 7 ... map[1996:chrome.exe 11400:python.exe 15336:chrome.exe 17420:chrome.exe 21816:chrome.exe 28496:chrome.exe 28808:node.exe]"}
+{"when":1781190893,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 7 to 9 ... map[1996:chrome.exe 11400:python.exe 15336:chrome.exe 17420:chrome.exe 21416:chrome.exe 21816:chrome.exe 26976:chrome.exe 28496:chrome.exe 28808:node.exe]"}
+{"when":1781190917,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 1 ... map[11400:python.exe]"}
+{"when":1781190918,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781190918,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781190919,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781191364,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781191364,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.332s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781191364,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 27020/28968)"}
+{"when":1781191364,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781191364,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.136s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781191365,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.393s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781191365,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781191365,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781191365,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[25836:python.exe]"}
+{"when":1781191374,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 5 ... map[10028:chrome.exe 18872:chrome.exe 21236:node.exe 25836:python.exe 28060:chrome.exe]"}
+{"when":1781191375,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 5 to 10 ... map[10028:chrome.exe 10280:chrome.exe 14748:chrome.exe 18872:chrome.exe 21236:node.exe 23512:chrome.exe 24164:chrome.exe 24700:chrome.exe 25836:python.exe 28060:chrome.exe]"}
+{"when":1781191377,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 5 ... map[10028:chrome.exe 18872:chrome.exe 21236:node.exe 25836:python.exe 28060:chrome.exe]"}
+{"when":1781191378,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781191378,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781191379,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781191471,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781191471,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.292s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781191471,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 2388/28616)"}
+{"when":1781191471,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.015s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781191471,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.171s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781191472,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.416s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781191472,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781191472,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781191472,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[12612:python.exe]"}
+{"when":1781191481,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 2 ... map[12612:python.exe 12884:node.exe]"}
+{"when":1781191482,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 2 to 10 ... map[11560:chrome.exe 12612:python.exe 12884:node.exe 17328:chrome.exe 17348:chrome.exe 19696:chrome.exe 20928:chrome.exe 21856:chrome.exe 26088:chrome.exe 26136:chrome.exe]"}
+{"when":1781191485,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 10 to 1 ... map[12612:python.exe]"}
+{"when":1781191485,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1781191485,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781191486,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1781191653,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\e1568679\\Documents\\Sema4\\module-2-robot\\robot.yaml","comment":"at task environment setup"}
+{"when":1781191653,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.304s Context: \"Sharma, Nikhil [External/TBD]\" \u003cEMRSN\\e1568679@9B9LKN3\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.7079]]."}
+{"when":1781191653,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment d0aa9ab9-863a-6893-c73d-8d48afc11e6a. (parent/pid: 29304/21416)"}
+{"when":1781191653,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"157c459feb660c59\" [windows_amd64 with 7 workers on 8 CPUs from \"conda.yaml\"]."}
+{"when":1781191653,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.132s Restore space from library [with 7 workers on 8 CPUs; with compression: true]."}
+{"when":1781191654,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.488s Fresh holotree done [with 7 workers on 8 CPUs]."}
+{"when":1781191654,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1781191654,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1781191654,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[8420:python.exe]"}
+{"when":1781191663,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 4 ... map[3428:chrome.exe 8420:python.exe 9920:chrome.exe 21404:node.exe]"}
+{"when":1781191663,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 4 to 9 ... map[2528:chrome.exe 3428:chrome.exe 8420:python.exe 9920:chrome.exe 21404:node.exe 28376:chrome.exe 28536:chrome.exe 29268:chrome.exe 29544:chrome.exe]"}
+{"when":1781191687,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 9 to 6 ... map[2528:chrome.exe 3428:chrome.exe 8420:python.exe 9920:chrome.exe 21404:node.exe 28376:chrome.exe]"}
+{"when":1781191687,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 6 to 1 ... map[8420:python.exe]"}
+{"when":1781191688,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1781191688,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1781191689,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
